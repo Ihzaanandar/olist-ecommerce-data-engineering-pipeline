@@ -378,10 +378,6 @@ Use the database credentials configured in the local `.env` file. Import the six
 - The staging load uses a full refresh. Dimension loading uses upsert behavior, while fact tables are reloaded as part of the workflow. Changes that remove records from source extracts should be reviewed against the dimension-loading strategy.
 - The raw dataset is not included in the repository. Users must obtain it from Kaggle and comply with its license.
 
-## Contributors
-
-- **Ihza Ananda Rachman**
-
 ## Data Attribution
 
 Olist. *Brazilian E-Commerce Public Dataset by Olist*. Available on Kaggle: <https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce>. Dataset license: **CC BY-NC-SA 4.0**.
