@@ -1,0 +1,82 @@
+# ================================
+# Secrets and environment settings
+# ================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ================================
+# Local datasets and ETL outputs
+# ================================
+/data/raw/
+/data/processed/
+*.parquet
+*.snappy
+
+# ================================
+# Airflow, Spark, and runtime files
+# ================================
+/logs/
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+spark-warehouse/
+metastore_db/
+derby.log
+artifacts/
+/tmp/
+/temp/
+
+# ================================
+# Logs and temporary files
+# ================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+
+# ================================
+# Operating system and IDE
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
